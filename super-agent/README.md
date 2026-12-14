@@ -4,6 +4,25 @@
 
 The two diagrams show how a ticket moves from intake to delivery.
 
+## Try it
+
+- Run `python3 super-agent/demo.py` for a scripted approval, rework and acceptance. Run `python3 super-agent/run.py` to type the request and choices yourself. After 打回 enter a revision note
+- Supply `--config config.json` based on [example.json](example.json). Commands are argument arrays. Set vendor labels to actual providers. Labels are checked locally and cannot verify provider identity. Replace the echo commands with trusted wrappers. Each reads JSON on stdin. Planners get role and task. The worker gets the order including both plans and feedback. The checker gets task, result and criteria and returns an ordered JSON list of question, Boolean pass and evidence fields. See [fake.py](fake.py)
+- Set `--output` to an existing private directory outside Git. The default is a fresh temporary directory. Keep filled orders and logs private. Each decision hashes the full logical card as sorted UTF-8 JSON, stored with the choice. The result decision closes local work. Diagram 2 describes a future outbound integration
+- Run `python3 -m unittest discover -s super-agent` for offline tests
+
+### Feishu / Lark reference adapter
+
+Use a custom app with bot capability and direct-message read, send and card update permissions. Set LARK_APP_ID, LARK_APP_SECRET, LARK_VERIFICATION_TOKEN and the intended user's LARK_OPEN_ID through the process environment. For global Lark set LARK_REGION to global. Route HTTPS POST requests to loopback port 8765 (override with LARK_PORT). While the foreground command `python3 super-agent/run.py --adapter lark` is running, use that HTTPS endpoint for event and card callbacks. Select unencrypted JSON v2 callbacks with verification token over TLS, subscribe to im.message.receive_v1 and card.action.trigger. Encrypted payloads are unsupported.
+
+Send one text DM, tap the decision button, then accept or send back. After sending back, DM the revision note. One process handles one ticket and exits. The adapter checks the sender, message, card and event IDs, with process-local deduplication. Restart recovery and reliable background delivery are unimplemented. The reference tests simulate HTTP API results and callbacks. No live app has been tested.
+
+[Send messages](https://open.feishu.cn/document/server-docs/im-v1/message/create) · [Update cards](https://open.feishu.cn/document/server-docs/im-v1/message-card/patch) · [Card callbacks](https://open.feishu.cn/document/feishu-cards/card-callback-communication/card-interaction-scene)
+
+## Field notes from the original workflow
+
+The diagrams and rules below describe the operating method. The public runner implements the single-ticket path above. Card budgets, reminder times and review limits are example policies.
+
 ## The idea in one paragraph
 
 Most multi-agent setups make the human sit in a terminal and referee. Super Agent moves the human to their phone. A task becomes a **ticket**. The only things that reach you are **cards** in your chat app: one that asks everything you need to decide before departure, and one that shows the result with *OK* or *send back*. Between those two cards, the lead agent splits the work, a second vendor gives an independent view, a worker does it, a different vendor accepts it. Everything is written to a ledger. Nobody grades their own work, and you are not the message bus.
@@ -114,6 +133,8 @@ A card should state the decision and give the reader enough context to make it.
 
 ### Things that went wrong, so you can skip them
 
+A send once exited successfully while the card never appeared. Too many options on one card caused that failure. Bulk closing old cards could also resend them. These incidents are why delivery readback and quiet in-place updates matter.
+
 - **A zero exit code is not a sent card.** After sending, look the card up and confirm it exists. Check the platform’s option limit if a send appears to succeed but the card is missing.
 - **Typed text is not a tap.** If the human writes on a card instead of tapping, do not guess. Send a short card stating your reading and ask if it is right.
 - **A reply on the wrong card** gets the same treatment.
@@ -155,7 +176,7 @@ Each step up in difficulty adds one cross-vendor check.
 
 | Play | Flow |
 |---|---|
-| **Solo** | One fresh session does it and delivers |
+| **Solo** | One fresh session drafts a low-risk answer. Independent acceptance remains pending |
 | **Do-and-review** | X does, Y reviews, one rework at most. Still disagree? Deliver with the disagreement |
 | **Two plans** | Direction-setting only. Two vendors draft blind to each other; the lead merges and shows what was adopted, what was not and why |
 
@@ -180,7 +201,7 @@ A tap by the human on a card addressed to the human counts. Another agent's "the
 ## Managed or direct, per ticket
 
 - **Managed** (default): the system runs the ticket and talks to the human only through cards.
-- **Direct:** the human drives one session themselves, in conversation and in document comments. No cards, and no other session interrupts.
+- **Direct:** the human drives one session themselves, in conversation and in document comments. Routine updates stay in that session.
 - Switching takes the human's own words. On switching to direct, open cards are withdrawn by the system. The five reserved things need a card in both modes.
 
 ## The bottom ledger
@@ -193,4 +214,4 @@ Every step is logged. Every decision goes to the authorization record. Every day
 
 ## Status
 
-This package contains the protocol, diagrams and templates. A chat adapter and execution environment are required to run the card workflow.
+The original private workflow ran daily for about a month on one chat platform. Some handoffs were manual and cross-vendor acceptance was incomplete on some paths. The public reference has been exercised locally with fake agents and simulated callbacks. Live delivery readback, scheduled reminders and automatic outbound sending are unimplemented.

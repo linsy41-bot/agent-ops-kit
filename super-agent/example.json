@@ -1,0 +1,38 @@
+{
+  "lead": {
+    "vendor": "demo-a",
+    "command": [
+      "{python}",
+      "{here}/fake.py",
+      "lead"
+    ]
+  },
+  "second": {
+    "vendor": "demo-b",
+    "command": [
+      "{python}",
+      "{here}/fake.py",
+      "second"
+    ]
+  },
+  "worker": {
+    "vendor": "demo-a",
+    "command": [
+      "{python}",
+      "{here}/fake.py",
+      "worker"
+    ]
+  },
+  "checker": {
+    "vendor": "demo-b",
+    "command": [
+      "{python}",
+      "{here}/fake.py",
+      "checker"
+    ]
+  },
+  "criteria": [
+    "是否包含任务原文？",
+    "是否注明轮次？"
+  ]
+}
