@@ -1,22 +1,36 @@
-## Super Agent (lite)
+# Agent Ops Kit
 
 [简体中文](README.zh-CN.md)
 
-Give one agent a task and another vendor the acceptance criteria. You decide what to authorize up front, then review the evidence on a result card.
+Send a task in chat. Approve the plan on a card. One agent does the work and another vendor checks it. Accept the result or send it back on the same ticket. Sending it to someone else takes separate approval.
 
-This first release contains a [skill](super-agent/SKILL.md), [two workflow diagrams](super-agent/README.md) and [templates](super-agent/templates.md). You can walk through a ticket in text. Live cards require your own chat adapter and agent runtime.
+| Package | What you can try | Five-minute demo |
+|---|---|---|
+| [Super Agent](super-agent/README.md) | Approve work, inspect the evidence and request a second round in your terminal | `python3 super-agent/demo.py` |
+| [Panel](panel/README.md) | Get three independent deduction ledgers and catch a reviewer who skipped the ending | `python3 panel/demo.py` |
+| [Personal Data Hub](hub/README.md) | Share redacted Markdown and hand work across machines through an append-only mailbox | `python3 hub/demo.py` |
 
-## Try one ticket
+Run from the repository root with Python 3.9+ and Git. All demos use temporary directories, fixtures and local processes. They work offline without credentials.
 
-1. Ask for a one-page comparison of two public libraries. On the decision card, agree on the libraries, audience and comparison criteria
-2. Give the worker a concrete test. Each claim about compatibility must link to a versioned source
-3. Have an independent reviewer check the frozen comparison against that test. Record missing evidence beside the affected claim
-4. Review the result card. Accept the comparison or send it back on the same ticket. Sending it to anyone else requires a separate decision
+## Who this is for
 
-See [setup instructions](PACKAGING.md) for Codex, Claude Code and tools that read AGENTS.md.
+- People using multiple agents who want a second vendor to check the work, or who pass work between machines
+- A single chat window may be simpler for occasional questions. Teams looking for a hosted scheduler will need separate infrastructure
+
+## What works today
+
+| Package | Exercised offline | Limits |
+|---|---|---|
+| Super Agent | Console cards, mock agents, work orders, acceptance and decision records | Feishu / Lark adapter tested with simulated requests only. Live bots and model CLIs unverified. Outbound delivery unimplemented |
+| Panel | Parallel commands, receipt checks, sample deductions and summary scaffold | Supply real reviewers. The convener verifies and fills the final fix list manually |
+| Hub | Two local Git repos, collector, worklog, letters and delivery probe | Configure remote Git sync yourself. Scheduled collection unimplemented |
+
+Each package stands alone. See [setup](PACKAGING.md) for the skills and plugin.
+
+## Credits
 
 Super Agent draws on [DeepSeek's public super-agent design and prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) and the [Agent Autoloop kernel](https://github.com/KKKKhazix/agent-autoloop/blob/main/README.en.md).
 
 ## License
 
-MIT.
+[MIT](LICENSE).

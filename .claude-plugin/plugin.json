@@ -1,7 +1,5 @@
 {
   "name": "agent-ops-kit",
-  "description": "Plan a task, assign independent acceptance and track the result on one ticket.",
-  "skills": [
-    "./super-agent/"
-  ]
+  "description": "Documented workflows for task handoff, independent review, and cross-machine coordination.",
+  "skills": ["./super-agent/", "./panel/", "./hub/"]
 }

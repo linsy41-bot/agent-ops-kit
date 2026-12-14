@@ -1,22 +1,36 @@
-## Super Agent 简化版
+# Agent Ops Kit
 
 [English](README.md)
 
-把任务交给一个 Agent，再请另一家模型按事先约定的标准验收。开工前，你在决策卡上定范围。交付时，你在结果卡上看证据，决定接受还是打回。
+从聊天软件发一句话，在卡片上批方案，让一家 Agent 执行、另一家逐项验收。结果卡可以打回重做。接受结果和授权外发分开处理。
 
-首发提供 [Skill](super-agent/SKILL.md)、[两张流程图](super-agent/README.md)和[工单模板](super-agent/templates.md)。可以先用文字走一遍流程。真实收发卡片需要自备消息适配器和 Agent 运行环境。
+| 能力 | 解决什么 | 五分钟试一下 |
+|---|---|---|
+| [Super Agent](super-agent/README.md) | 在终端看审批、执行、验收和打回第二轮 | `python3 super-agent/demo.py` |
+| [Panel](panel/README.md) | 冻结同一稿，三家独立扣分，拦下漏读的评审 | `python3 panel/demo.py` |
+| [Personal Data Hub](hub/README.md) | 跨机共享脱敏 Markdown，用只追加信箱交接 | `python3 hub/demo.py` |
 
-## 用一张工单试跑
+在仓库根目录运行。需要 Python 3.9+ 和 Git。三个 demo 用虚构数据和本地临时目录，离线可跑。
 
-1. 请 Agent 用一页纸比较两个开源库。先在决策卡上定好比较对象、读者和比较维度
-2. 写明验收标准。每条兼容性结论都要附对应版本的来源链接
-3. 请另一家模型核对同一版比较稿，把缺失的证据标在对应结论旁边
-4. 查看结果卡，接受交付或在原工单打回。发给其他人需要另行确认
+## 适合谁
 
-Codex、Claude Code 和只读 AGENTS.md 的工具可参考[接入说明](PACKAGING.md)。
+- 同时使用多个 Agent，希望把执行、验收和人的决定分开，或需要在几台机器间交接
+- 只在一个窗口偶尔问答，或需要托管服务和自动部署的人，这套工具会增加额外工作
+
+## 现在到什么程度
+
+| 包 | 离线可验证 | 还缺什么 |
+|---|---|---|
+| Super Agent | 终端卡片、模拟 Agent、派活单、逐项验收、授权记录 | 飞书 / Lark 参考适配器只做模拟请求测试，真实机器人与模型未联调。自动外发未实现 |
+| Panel | 三路并行、回执校验、扣分账和汇总骨架 | 真实评审需自行配置。最终改稿清单由召集人核对填写，未实现自动裁决 |
+| Hub | 两个本地 Git 仓库、采集、工作日志、信件、探针 | 跨机同步需自行配置 Git，未实现定时采集 |
+
+接入说明见 [Packaging](PACKAGING.md)。三个包各自独立。
+
+## 致谢
 
 Super Agent 参考 [DeepSeek 的公开设计与原型](https://github.com/deepseek-ai/dsh-superagent-prototype)和 [Agent Autoloop 内核](https://github.com/KKKKhazix/agent-autoloop/blob/main/README.en.md)。
 
 ## 许可证
 
-MIT。
+[MIT](LICENSE)。
