@@ -1,0 +1,7 @@
+{
+  "name": "agent-ops-kit",
+  "description": "Plan a task, assign independent acceptance and track the result on one ticket.",
+  "skills": [
+    "./super-agent/"
+  ]
+}
