@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 372" role="img" aria-labelledby="title">
+<title id="title">Agent Ops Kit · 派活、评稿、接着干 · Linsy</title>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="#626077"/></pattern></defs>
+<rect width="1260" height="372" rx="24" fill="#171824"/>
+<rect x="654" y="15" width="590" height="342" rx="20" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g fill="#c2ff68"><path d="M56 45h14v14h14v14H70v14H56V73H42V59h14z"/><text x="100" y="74" font-size="23" font-weight="700" letter-spacing="3">LINSY / FIELD KIT 01</text></g>
+<text x="41" y="191" font-weight="800" font-size="93" letter-spacing="-5" fill="#faf7ee">Agent Ops Kit</text>
+<text x="48" y="255" font-size="35" fill="#faf7ee">派活、审稿、换台电脑接着干。</text>
+<path d="M49 292h568" stroke="#474858" stroke-width="2"/>
+<text x="49" y="334" fill="#c2ff68" font-size="21" font-family="monospace">3 SKILLS   /   PYTHON 3.9+   /   MIT</text>
+<g transform="translate(676 90) rotate(-10 91 109)">
+<rect x="5" y="9" width="186" height="222" rx="19" fill="#060713" stroke="#060713" stroke-width="5"/>
+<rect width="186" height="222" rx="19" fill="#c2ff68" stroke="#171824" stroke-width="5"/>
+<path d="M5 45h176M5 173h176" stroke="#171824" stroke-width="2"/>
+<text x="15" y="31" font-size="20" font-weight="bold" font-family="monospace" fill="#171824">01 / 03</text>
+<circle cx="161" cy="23" r="6" fill="#171824"/>
+<g transform="translate(35 65) scale(.92)" stroke="#171824" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="0" y="0" width="118" height="80" rx="15"/><path d="M25 24h66M25 42h37"/><circle cx="94" cy="72" r="30" fill="#171824"/><path d="m80 72 10 10 18-20" stroke="#c2ff68"/></g>
+<text x="93" y="205" text-anchor="middle" font-size="21" font-weight="bold" fill="#171824">Super Agent</text></g>
+<g transform="translate(847 53) rotate(0 91 109)">
+<rect x="5" y="9" width="186" height="222" rx="19" fill="#060713" stroke="#060713" stroke-width="5"/>
+<rect width="186" height="222" rx="19" fill="#ff9965" stroke="#171824" stroke-width="5"/>
+<path d="M5 45h176M5 173h176" stroke="#171824" stroke-width="2"/>
+<text x="15" y="31" font-size="20" font-weight="bold" font-family="monospace" fill="#171824">02 / 03</text>
+<circle cx="161" cy="23" r="6" fill="#171824"/>
+<g transform="translate(35 65) scale(.92)" stroke="#171824" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M10 0h94v90H10z"/><path d="M28 23h54M28 44h27M28 65h20"/><circle cx="88" cy="65" r="23" fill="#ff9965"/><path d="m105 82 17 17"/></g>
+<text x="93" y="205" text-anchor="middle" font-size="21" font-weight="bold" fill="#171824">Panel</text></g>
+<g transform="translate(1018 87) rotate(10 91 109)">
+<rect x="5" y="9" width="186" height="222" rx="19" fill="#060713" stroke="#060713" stroke-width="5"/>
+<rect width="186" height="222" rx="19" fill="#b99bff" stroke="#171824" stroke-width="5"/>
+<path d="M5 45h176M5 173h176" stroke="#171824" stroke-width="2"/>
+<text x="15" y="31" font-size="20" font-weight="bold" font-family="monospace" fill="#171824">03 / 03</text>
+<circle cx="161" cy="23" r="6" fill="#171824"/>
+<g transform="translate(35 65) scale(.92)" stroke="#171824" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="m0 64 57-28 57 28-57 28zM0 46l57-28 57 28-57 28zM0 28 57 0l57 28-57 28z" fill="#b99bff"/><path d="M47 28h20"/></g>
+<text x="93" y="205" text-anchor="middle" font-size="21" font-weight="bold" fill="#171824">Hub</text></g>
+</g></svg>

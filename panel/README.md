@@ -1,12 +1,16 @@
-# Panel — an independent review panel for your own writing
+[Agent Ops Kit](../README.md) · [简体中文](README.zh-CN.md) · [Next → Hub](../hub/README.md)
 
-Run the [offline example and command guide](RUN.md) with `python3 panel/demo.py`. The field notes below describe the original manual process.
+# 🟠 Panel · Where did the last point go?
 
-**Three vendors. Same brief. No one sees anyone else. The summarizer does not score.**
+> “Show me one line I should change, the standard it falls short of and how to tell when I’ve fixed it.”
 
-Ask one model to review your document and you get a compliment with footnotes. Panel sends the same frozen version to top-tier models from three different vendors, each in its own sealed directory, and makes each one keep a **deduction ledger**: every lost point must name the evidence, the standard it violates, and the exact fix. A convener merges the three ledgers into one ranked fix list.
+I ask three reviewers to work from the same frozen text. Each keeps a ledger. I start with the fixes they agree on and keep the dissenting notes beside them.
 
-> The author's instruction to the reviewers, verbatim in spirit: *do not please me; wake me up; measure me against what the market agrees is first-rate.*
+Run `python3 panel/demo.py`. A and B return balanced deductions. C missed the final heading. The line **重跑 (last heading mismatch)** is the test catching it. The demo exits successfully when that check works. A real round exits 2 when a reviewer needs another pass.
+
+[Run a real round](RUN.md) · [Prepare the brief](brief.md) · [Choose a rubric](rubrics.md)
+
+The notes below cover the manual review method. The runner separates working directories and holds replies until every command exits. Commands under the same OS account can still access other readable files.
 
 ## When to use it
 
@@ -23,7 +27,7 @@ Ask one model to review your document and you get a compliment with footnotes. P
 1. **Freeze the version.** Record a revision id or the first 12 hex digits of the file's sha256. Export full text. If the export drops formatting or images, say so at the top in a clearly marked note.
 2. **Pick a rubric** by document type from [`rubrics.md`](rubrics.md) and copy it whole into the brief. No rubric for this type? Draft one and let the panel critique the rubric in the first round.
 3. **Fill the brief** from [`brief.md`](brief.md). Give only what the reader of the document would know. Never: the author's self-assessment, the previous round's scores, a change log.
-4. **Build three sealed directories**, each holding exactly the brief, the rubric and the document. Outside any git repository.
+4. **Build three separate working directories**, each holding exactly the brief, the rubric and the document. Outside any git repository.
 5. **Send to all three at once.**
 6. **Completeness check.** Each reply must begin by quoting the title of the document's last section. Wrong title means that reviewer did not get the full text: rerun it.
 7. **Balance check.** In every dimension, deductions must sum to 10 minus the score, and every line needs evidence and a concrete fix. A ledger that does not balance goes back.

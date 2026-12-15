@@ -1,8 +1,20 @@
-# Super Agent (lite) — hand off a task from your chat app, get it back as a card
+[Agent Ops Kit](../README.md) · [简体中文](README.zh-CN.md) · [Next → Panel](../panel/README.md)
 
-**You message an assistant in the IM you already use. Agents from different vendors plan, do and check each other in the background. You tap one card before work starts and one card when it is done.**
+# 🟢 Super Agent · Give the work back to the agents
 
-The two diagrams show how a ticket moves from intake to delivery.
+> “I’ll approve the plan. Show me what the checker found before you call it done.”
+
+I wanted two useful interruptions. The first card settles the scope. The second puts the result and the evidence in front of me. If I send it back, the next round stays on the same ticket.
+
+## Console controls
+
+| On screen | What it does |
+|---|---|
+| 要你定 → 批准 / 取消 | Decide → approve the work order or cancel |
+| 结果卡 → 打回 | Send it back, then type the specific change |
+| 结果卡 → 可以 | Accept this result. Distribution would need separate approval |
+
+In the book club demo, the checker confirms the draft quotes the task and includes a round number. Both tests pass, yet the invitation still needs a time. That’s where you come in.
 
 ## Try it
 

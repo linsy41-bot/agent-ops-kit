@@ -1,5 +1,5 @@
 {
   "name": "agent-ops-kit",
-  "description": "Documented workflows for task handoff, independent review, and cross-machine coordination.",
+  "description": "Three skills for working with AI agents: approve a task, get independent reviews, and pick up on another machine. 派活、独立评审、跨机交接。",
   "skills": ["./super-agent/", "./panel/", "./hub/"]
 }

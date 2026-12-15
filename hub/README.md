@@ -1,14 +1,18 @@
-# Hub — a personal data hub for many agents on many machines
+[Agent Ops Kit](../README.md) · [简体中文](README.zh-CN.md) · [Start over → Super Agent](../super-agent/README.md)
 
-**Every agent reads the same past. Only one machine writes each project. Agents on different machines talk through git.**
+# 🟣 Personal Data Hub · Where did we leave off?
 
-Hub (the author calls it PDH, Personal Data Hub) answers three questions that appear the moment you run agents on more than one machine:
+> “Find the decision that changed yesterday’s headline. Then tell me which draft it applies to.”
 
-1. *What did the other agents do yesterday?* — the **hub**
-2. *How does an agent on machine A hand work to an agent on machine B?* — the **mailbox**
-3. *Which way of reaching another agent actually works?* — the **channel table**
+I used to think a successful command meant the other agent had my message. One route quietly queued it until someone opened the thread. Now I check three things.
 
-It is a framework in the plain sense: a directory layout, a handful of rules and three small formats. No server. Two private git repositories and whatever agent harnesses you already use.
+| Question | Where I look |
+|---|---|
+| What changed? | A Markdown mirror with one writer per project |
+| Who needs to do what? | A letter in the sender’s own direction |
+| Did they actually start? | A matching reply from the receiver |
+
+Run `python3 hub/demo.py`. Watch a sample password disappear from the mirror, an attempt to rewrite a letter fail, and a local receiver answer a fresh challenge.
 
 ## Five-minute run
 
