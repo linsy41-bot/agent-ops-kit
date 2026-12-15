@@ -1,5 +1,5 @@
 {
   "name": "agent-ops-kit",
-  "description": "Three skills for working with AI agents: approve a task, get independent reviews, and pick up on another machine. 派活、独立评审、跨机交接。",
+  "description": "Approvals, independent reviews and cross-machine handoffs for AI agents. 多 Agent 任务审批、独立评审与跨机交接。",
   "skills": ["./super-agent/", "./panel/", "./hub/"]
 }

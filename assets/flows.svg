@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 436" width="1320" height="436" role="img" aria-labelledby="t"><title id="t">Inputs, actions and records for each skill</title><rect width="1320" height="436" fill="#f1f5fa"/>
+<rect x="24" y="24" width="404" height="388" rx="16" fill="white" stroke="#dce4ef" stroke-width="2"/>
+<text x="46" y="72" font-family="Menlo,Consolas,monospace" font-weight="700" font-size="22" fill="#2d5ec0" text-anchor="start" letter-spacing="0">01</text>
+<text x="95" y="72" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-weight="700" font-size="29" fill="#10213b" text-anchor="start" letter-spacing="-0.8">Super Agent</text>
+<path d="M44 99L408 99" stroke="#dce4ef" stroke-width="2" opacity="1"/>
+<path d="M226 169v34m-7 -7l7 7 7 -7" fill="none" stroke="#2d5ec0" stroke-width="2.5"/>
+<path d="M226 285v34m-7 -7l7 7 7 -7" fill="none" stroke="#2d5ec0" stroke-width="2.5"/>
+<text x="226" y="144" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-weight="400" font-size="25" fill="#263e58" text-anchor="middle" letter-spacing="0">Request and criteria</text>
+<rect x="46" y="218" width="360" height="54" rx="9" fill="#2d5ec0" opacity="0.085"/>
+<text x="226" y="253" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-weight="600" font-size="24" fill="#2d5ec0" text-anchor="middle" letter-spacing="-0.45">Approve · Assign · Verify</text>
+<text x="226" y="369" font-family="Menlo,Consolas,monospace" font-weight="600" font-size="23" fill="#10213b" text-anchor="middle" letter-spacing="0">authorizations.jsonl</text>
+<rect x="458" y="24" width="404" height="388" rx="16" fill="white" stroke="#dce4ef" stroke-width="2"/>
+<text x="480" y="72" font-family="Menlo,Consolas,monospace" font-weight="700" font-size="22" fill="#00695e" text-anchor="start" letter-spacing="0">02</text>
+<text x="529" y="72" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-weight="700" font-size="29" fill="#10213b" text-anchor="start" letter-spacing="-0.8">Panel</text>
+<path d="M478 99L842 99" stroke="#dce4ef" stroke-width="2" opacity="1"/>
+<path d="M660 169v34m-7 -7l7 7 7 -7" fill="none" stroke="#00695e" stroke-width="2.5"/>
+<path d="M660 285v34m-7 -7l7 7 7 -7" fill="none" stroke="#00695e" stroke-width="2.5"/>
+<text x="660" y="144" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-weight="400" font-size="25" fill="#263e58" text-anchor="middle" letter-spacing="0">Draft, brief and rubric</text>
+<rect x="480" y="218" width="360" height="54" rx="9" fill="#00695e" opacity="0.085"/>
+<text x="660" y="253" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-weight="600" font-size="24" fill="#00695e" text-anchor="middle" letter-spacing="-0.45">Review · Check deductions</text>
+<text x="660" y="369" font-family="Menlo,Consolas,monospace" font-weight="600" font-size="23" fill="#10213b" text-anchor="middle" letter-spacing="0">summary.md</text>
+<rect x="892" y="24" width="404" height="388" rx="16" fill="white" stroke="#dce4ef" stroke-width="2"/>
+<text x="914" y="72" font-family="Menlo,Consolas,monospace" font-weight="700" font-size="22" fill="#a3460f" text-anchor="start" letter-spacing="0">03</text>
+<text x="963" y="72" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-weight="700" font-size="29" fill="#10213b" text-anchor="start" letter-spacing="-0.8">Personal Data Hub</text>
+<path d="M912 99L1276 99" stroke="#dce4ef" stroke-width="2" opacity="1"/>
+<path d="M1094 169v34m-7 -7l7 7 7 -7" fill="none" stroke="#a3460f" stroke-width="2.5"/>
+<path d="M1094 285v34m-7 -7l7 7 7 -7" fill="none" stroke="#a3460f" stroke-width="2.5"/>
+<text x="1094" y="144" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-weight="400" font-size="25" fill="#263e58" text-anchor="middle" letter-spacing="0">Project notes and request</text>
+<rect x="914" y="218" width="360" height="54" rx="9" fill="#a3460f" opacity="0.085"/>
+<text x="1094" y="253" font-family="Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif" font-weight="600" font-size="24" fill="#a3460f" text-anchor="middle" letter-spacing="-0.45">Collect · Send · Probe</text>
+<text x="1094" y="369" font-family="Menlo,Consolas,monospace" font-weight="600" font-size="23" fill="#10213b" text-anchor="middle" letter-spacing="0">hub/   +   mailbox/</text>
+</svg>
